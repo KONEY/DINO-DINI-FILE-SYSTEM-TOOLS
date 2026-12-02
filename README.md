@@ -128,3 +128,5 @@
 ----------
 
 Copyright 2005 (C) Jesper Blynel <jesper@blynel.dk>
+
+DISCLAIMER: I'm not the author of this software. I'm making it public again to save it from oblivion.
