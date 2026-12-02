@@ -1,5 +1,8 @@
 # DINO-DINI-FILE-SYSTEM-TOOLS
-## Tools for extracting files from Player Manager, Kick Off 2 + Add-ons and Goal! by Jesper Blynel
+## Tools for extracting files from Player Manager, Kick Off 2 + Add-ons and Goal! - by Jesper Blynel
+
+This tool is needed in order to compile kickoff2 disk images from my GFX restyle project: https://github.com/KONEY/ko2-gfx-restyle-amiga
+
 ### PROGRAMS INCLUDED
 - readdisk.exe   - extracts files from adf-image to directory
 - writedisk.exe  - writes back adf-image from files in directory
