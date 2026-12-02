@@ -4,11 +4,11 @@
 This tool is needed in order to compile kickoff2 disk images from my GFX restyle project: https://github.com/KONEY/ko2-gfx-restyle-amiga
 
 ### PROGRAMS INCLUDED
-- readdisk.exe   - extracts files from adf-image to directory
-- writedisk.exe  - writes back adf-image from files in directory
-- readfiles.exe  - extracts files within file to directory
-- writefiles.exe - writes back file from files in directory to single file
-- hexdiff.exe   - prints out differences in binary files
+- readdisk.exe   - *extracts files from adf-image to directory*
+- writedisk.exe  - *writes back adf-image from files in directory*
+- readfiles.exe  - *extracts files within file to directory*
+- writefiles.exe - *writes back file from files in directory to single file*
+- hexdiff.exe   - *prints out differences in binary files*
 
   All programs are to be used from the shell (DOS-prompt). To to able to
   execute the program from any directory either add this directory to
